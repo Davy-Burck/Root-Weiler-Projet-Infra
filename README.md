@@ -12,6 +12,24 @@ Projet fil rouge mené en équipe dans le cadre de la formation **Cybersécurit�
 
 ## Contexte
 
+## Contexte & L'entreprise fictive
+
+**Root-Weiler** est une **clinique vétérinaire fictive** basée à **Breuschwickersheim (Alsace)**, imaginée comme cas concret pour concevoir, déployer, sécuriser et auditer un système d'information complet de PME (du **01/12/2026 au 14/12/2026**).
+
+### L'activité & les locaux de la clinique
+* **1 espace d'accueil** (gestion des clients, rendez-vous et facturation)
+* **2 salles d'examen** et **1 salle d'imagerie**
+* **1 salle d'opération**
+* **1 service de vétérinaire à domicile** (accès distant sécurisé par VPN)
+* **1 site web client** (vitrine et prise de rendez-vous en ligne)
+
+### Les enjeux métier & sécurité
+Comme toute structure manipulant des dossiers médicaux, des images et des données personnelles clients, la clinique avait besoin d'une infrastructure :
+* **Cloisonnée** : séparer strictement le site web public (DMZ), les serveurs internes, les postes employés et les salles opérationnelles.
+* **Sécurisée & conforme** : appliquer le moindre privilège par métier (*vétérinaires, accueil, auxiliaires, stagiaires*) pour protéger la confidentialité des données.
+* **Résiliente** : garantir la disponibilité et la récupération des données grâce à une stratégie de sauvegarde **3-2-1**.
+* **Supervisée & auditée** : détecter les anomalies réseau/système et corriger les vulnérabilités identifiées lors d'un pentest croisé.
+
 Conception, déploiement, sécurisation et audit (pentest croisé) du système d'information du cabinet vétérinaire fictif **Root-Weiler** (`rootweiler.local`, Breuschwickersheim) : segmentation réseau, gestion centralisée des identités et des droits, stockage sécurisé, sauvegarde 3-2-1, application web/base de données et supervision.
 
 ---
